@@ -1,0 +1,59 @@
+{
+  "ptbxl_path": "./data/",
+  "chapman_path": "/home/robotics-and-ai/disser_/jour/chapman_dataset",
+  "output_root": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final",
+  "sampling_rate": 100,
+  "signal_length": 1000,
+  "num_leads": 12,
+  "num_classes": 5,
+  "class_names": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "model_channels": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "kernel_size": 7,
+  "dropout": 0.3,
+  "arch": "resnet1d",
+  "batch_size": 64,
+  "lr": 0.001,
+  "epochs": 30,
+  "xshield_weight": 0.1,
+  "background_size": 200,
+  "shap_n_samples": 50,
+  "num_runs": 10,
+  "seed": 42,
+  "win1": [
+    300,
+    500
+  ],
+  "win2": [
+    500,
+    800
+  ],
+  "cdla_bootstrap": 1000,
+  "cdla_permutations": 10000,
+  "run_legacy_ramp_protocol": true,
+  "legacy_ramp_steps": 100,
+  "chapman_cdla_per_class": 40,
+  "chapman_cls_per_class_pos": 200,
+  "chapman_cls_per_class_neg": 200,
+  "patient_bootstrap_draws": 1000,
+  "run_xshield_ablation": true,
+  "run_reverse_transfer": true,
+  "checkpoint_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/checkpoints",
+  "results_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/results",
+  "plots_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/plots",
+  "logs_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/logs",
+  "artifacts_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/artifacts",
+  "cache_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/cache",
+  "tables_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/tables",
+  "paper_dir": "/home/robotics-and-ai/disser_/A_CDLA_PIPELINE_Final/paper"
+}

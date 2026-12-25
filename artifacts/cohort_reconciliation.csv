@@ -1,0 +1,26 @@
+stage,count
+PTB-XL records (raw meta),21799
+PTB-XL after read_error drop,21799
+PTB-XL after too_short drop,21799
+PTB-XL after no_superclass drop,21388
+PTB-XL kept (used downstream),21388
+PTB-XL unique patients (kept),18617
+Chapman records (raw .hea),45152
+Chapman after read_error drop,45150
+Chapman after too_short drop,45150
+Chapman after no_codes drop,45150
+Chapman after no_mapped_label drop,34679
+Chapman kept (audit),34679
+Chapman sum of all exclusions,10473
+Chapman kept records with >=2 superclasses,10002
+Chapman kept records (single-label),24677
+Chapman kept (after non-finite cleanup),34598
+Chapman kept / NORM positives,9111
+Chapman kept / MI positives,205
+Chapman kept / STTC positives,23236
+Chapman kept / CD positives,5715
+Chapman kept / HYP positives,7834
+Balanced Chapman subset (unique records),1955
+Balanced Chapman subset (per-class sum),2000
+CDLA Chapman cohort (unique records),200
+CDLA Chapman cohort (per-class sum),200

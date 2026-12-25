@@ -1,0 +1,44 @@
+arch = resnet1d
+params = 90469
+
+ECGResNet1D(
+  (stem): Sequential(
+    (0): Conv1d(12, 16, kernel_size=(15,), stride=(2,), padding=(7,), bias=False)
+    (1): GroupNorm(1, 16, eps=1e-05, affine=True, bias=True)
+    (2): ReLU()
+  )
+  (blocks): Sequential(
+    (0): ResNet1DBlock(
+      (conv1): Conv1d(16, 16, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn1): GroupNorm(1, 16, eps=1e-05, affine=True, bias=True)
+      (conv2): Conv1d(16, 16, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn2): GroupNorm(1, 16, eps=1e-05, affine=True, bias=True)
+      (drop): Dropout(p=0.3, inplace=False)
+    )
+    (1): Conv1d(16, 32, kernel_size=(1,), stride=(1,), bias=False)
+    (2): GroupNorm(1, 32, eps=1e-05, affine=True, bias=True)
+    (3): ReLU()
+    (4): ResNet1DBlock(
+      (conv1): Conv1d(32, 32, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn1): GroupNorm(1, 32, eps=1e-05, affine=True, bias=True)
+      (conv2): Conv1d(32, 32, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn2): GroupNorm(1, 32, eps=1e-05, affine=True, bias=True)
+      (drop): Dropout(p=0.3, inplace=False)
+    )
+    (5): Conv1d(32, 64, kernel_size=(1,), stride=(1,), bias=False)
+    (6): GroupNorm(1, 64, eps=1e-05, affine=True, bias=True)
+    (7): ReLU()
+    (8): ResNet1DBlock(
+      (conv1): Conv1d(64, 64, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn1): GroupNorm(1, 64, eps=1e-05, affine=True, bias=True)
+      (conv2): Conv1d(64, 64, kernel_size=(7,), stride=(1,), padding=(3,), bias=False)
+      (gn2): GroupNorm(1, 64, eps=1e-05, affine=True, bias=True)
+      (drop): Dropout(p=0.3, inplace=False)
+    )
+    (9): Conv1d(64, 128, kernel_size=(1,), stride=(1,), bias=False)
+    (10): GroupNorm(1, 128, eps=1e-05, affine=True, bias=True)
+    (11): ReLU()
+  )
+  (gap): AdaptiveAvgPool1d(output_size=1)
+  (fc): Linear(in_features=128, out_features=5, bias=True)
+)
