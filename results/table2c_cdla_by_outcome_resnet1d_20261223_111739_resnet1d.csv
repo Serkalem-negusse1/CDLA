@@ -1,0 +1,11 @@
+Class,Variant,n_correct,n_incorrect,CDLA_correct,CDLA_correct_lo,CDLA_correct_hi,CDLA_incorrect,CDLA_incorrect_lo,CDLA_incorrect_hi,delta,delta_lo,delta_hi,p_raw,p_holm,verdict
+NORM,gradient,29,29,0.9441,0.7622,0.972,0.8881,0.7832,0.951,0.0167,-0.1049,0.1329,0.764,1.0,no significant difference
+NORM,clustered,29,29,0.9371,0.818,0.979,0.972,0.9229,0.993,-0.0404,-0.1469,0.028,0.358,1.0,no significant difference
+MI,gradient,40,2,0.9371,0.8951,0.979,,,,,,,,,no significant difference
+MI,clustered,40,2,0.965,0.9161,0.986,,,,,,,,,no significant difference
+STTC,gradient,67,74,0.951,0.9091,0.979,0.9161,0.8531,0.958,0.0375,-0.021,0.0979,0.278,1.0,no significant difference
+STTC,clustered,67,74,0.986,0.951,1.0,0.993,0.9439,1.0,0.0012,-0.035,0.042,1.0,1.0,no significant difference
+CD,gradient,52,9,0.958,0.9301,0.986,0.951,0.846,0.972,0.045,-0.014,0.126,0.224,1.0,no significant difference
+CD,clustered,52,9,0.986,0.958,1.0,0.958,0.8879,0.986,0.0293,-0.0142,0.0979,0.336,1.0,no significant difference
+HYP,gradient,24,36,0.8951,0.8322,0.972,0.8811,0.7552,0.951,0.0364,-0.0631,0.1608,0.59,1.0,no significant difference
+HYP,clustered,24,36,0.9301,0.8811,0.965,0.958,0.8601,0.979,-0.0102,-0.0769,0.0769,0.776,1.0,no significant difference

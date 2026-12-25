@@ -1,0 +1,6 @@
+Class,CDLA_clustered,CDLA_gradient,diff,diff_lo,diff_hi,p_raw,p_holm,CoV_clustered,CoV_gradient,CoV_reduction_%,SRA_clustered,SRA_gradient,SRA_improvement_%,verdict
+NORM,0.965,0.951,-0.0083,-0.0629,0.049,0.92,1.0,5.122,8.803,41.8,0.741,0.544,36.2,no significant difference
+MI,0.9371,0.9441,0.0341,-0.028,0.1049,0.338,1.0,4.769,9.872,51.7,0.751,0.534,40.5,no significant difference
+STTC,0.993,0.993,0.0025,-0.021,0.028,1.0,1.0,4.963,9.554,48.1,0.722,0.525,37.4,no significant difference
+CD,1.0,0.972,0.0172,-0.014,0.049,0.424,1.0,4.841,10.023,51.7,0.727,0.499,45.8,no significant difference
+HYP,0.958,0.986,-0.0106,-0.049,0.028,0.726,1.0,4.914,9.482,48.2,0.744,0.535,39.2,no significant difference

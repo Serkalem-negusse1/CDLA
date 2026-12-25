@@ -1,0 +1,6 @@
+Class,n_pairs,cov_c,cov_g,d_cov,d_cov_lo,d_cov_hi,p_cov,sra_c,sra_g,d_sra,d_sra_lo,d_sra_hi,p_sra,p_cov_holm,p_sra_holm,verdict_cov,verdict_sra
+NORM,9,5.2583,8.8026,-3.5443,-3.745,-2.0415,0.0,0.7331,0.5496,0.1835,0.138,0.1784,0.0,0.0,0.0,clustered better (lower CoV),clustered better (higher SRA)
+MI,9,4.7693,9.4272,-4.6579,-4.2613,-2.3083,0.0,0.7443,0.526,0.2182,0.1659,0.212,0.0,0.0,0.0,clustered better (lower CoV),clustered better (higher SRA)
+STTC,9,4.963,9.4796,-4.5166,-4.0348,-2.0212,0.0,0.7235,0.5291,0.1944,0.1457,0.1892,0.0,0.0,0.0,clustered better (lower CoV),clustered better (higher SRA)
+CD,8,4.8411,10.195,-5.3539,-5.0171,-1.8494,0.0,0.7315,0.5109,0.2207,0.1568,0.2136,0.0,0.0,0.0,clustered better (lower CoV),clustered better (higher SRA)
+HYP,10,4.9142,9.4822,-4.568,-4.5548,-2.5855,0.0,0.7456,0.5453,0.2003,0.1576,0.1938,0.0,0.0,0.0,clustered better (lower CoV),clustered better (higher SRA)

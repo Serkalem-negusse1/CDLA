@@ -1,0 +1,6 @@
+class,cdla_with_xshield,cdla_without_xshield,delta
+NORM,0.979,0.979,0.0
+MI,0.9371,0.9441,0.007
+STTC,0.965,0.958,-0.007
+CD,0.958,0.986,0.028
+HYP,0.9021,0.9441,0.042

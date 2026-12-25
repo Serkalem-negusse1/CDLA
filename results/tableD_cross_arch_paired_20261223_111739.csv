@@ -1,0 +1,11 @@
+Class,Variant,CDLA_cnn,CDLA_rn,diff,diff_lo,diff_hi,p_raw,p_holm,verdict
+NORM,gradient,0.965,0.979,0.0109,-0.0629,0.1049,0.934,1.0,no significant difference
+NORM,clustered,0.965,0.979,-0.0311,-0.0909,0.028,0.384,1.0,no significant difference
+MI,gradient,0.9371,0.9441,-0.0566,-0.1329,0.014,0.17,1.0,no significant difference
+MI,clustered,0.9371,0.972,-0.0287,-0.0979,0.028,0.448,1.0,no significant difference
+STTC,gradient,0.993,0.951,0.0482,0.014,0.0839,0.014,0.14,no significant difference
+STTC,clustered,0.993,0.993,0.0012,-0.021,0.028,1.0,1.0,no significant difference
+CD,gradient,0.972,0.965,-0.0018,-0.0559,0.042,1.0,1.0,no significant difference
+CD,clustered,0.993,0.986,-0.0063,-0.042,0.028,0.928,1.0,no significant difference
+HYP,gradient,0.986,0.9161,0.0719,0.0138,0.1469,0.026,0.234,no significant difference
+HYP,clustered,0.972,0.9441,0.0141,-0.035,0.0631,0.724,1.0,no significant difference

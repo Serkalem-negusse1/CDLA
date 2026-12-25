@@ -1,0 +1,72 @@
+{
+  "NORM": [
+    [
+      "NORM",
+      "gradient"
+    ],
+    [
+      "NORM",
+      "clustered"
+    ],
+    [
+      "NORM",
+      "window"
+    ]
+  ],
+  "MI": [
+    [
+      "MI",
+      "gradient"
+    ],
+    [
+      "MI",
+      "clustered"
+    ],
+    [
+      "MI",
+      "window"
+    ]
+  ],
+  "STTC": [
+    [
+      "STTC",
+      "gradient"
+    ],
+    [
+      "STTC",
+      "clustered"
+    ],
+    [
+      "STTC",
+      "window"
+    ]
+  ],
+  "CD": [
+    [
+      "CD",
+      "gradient"
+    ],
+    [
+      "CD",
+      "clustered"
+    ],
+    [
+      "CD",
+      "window"
+    ]
+  ],
+  "HYP": [
+    [
+      "HYP",
+      "gradient"
+    ],
+    [
+      "HYP",
+      "clustered"
+    ],
+    [
+      "HYP",
+      "window"
+    ]
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "n_clusters": [
+    {
+      "n_clusters": 2,
+      "time_s": 4.295477628707886,
+      "faithfulness": 0.4907407407407408
+    },
+    {
+      "n_clusters": 3,
+      "time_s": 4.306503772735596,
+      "faithfulness": 0.47751322751322756
+    },
+    {
+      "n_clusters": 5,
+      "time_s": 4.302592754364014,
+      "faithfulness": 0.4814814814814815
+    },
+    {
+      "n_clusters": 8,
+      "time_s": 4.309755086898804,
+      "faithfulness": 0.4894179894179894
+    },
+    {
+      "n_clusters": 10,
+      "time_s": 4.3423590660095215,
+      "faithfulness": 0.4828042328042328
+    }
+  ],
+  "background_size": [
+    {
+      "background_size": 50,
+      "time_s": 4.475971937179565,
+      "faithfulness": 0.44973544973544977
+    },
+    {
+      "background_size": 100,
+      "time_s": 4.5654497146606445,
+      "faithfulness": 0.4907407407407408
+    },
+    {
+      "background_size": 200,
+      "time_s": 4.512383222579956,
+      "faithfulness": 0.46825396825396826
+    },
+    {
+      "background_size": 400,
+      "time_s": 4.509903430938721,
+      "faithfulness": 0.45502645502645506
+    },
+    {
+      "background_size": 800,
+      "time_s": 4.627776622772217,
+      "faithfulness": 0.45634920634920634
+    }
+  ],
+  "shap_n_samples": [
+    {
+      "n_samples": 25,
+      "time_s": 2.3931469917297363,
+      "faithfulness": 0.48412698412698413
+    },
+    {
+      "n_samples": 50,
+      "time_s": 4.412156105041504,
+      "faithfulness": 0.5105820105820106
+    },
+    {
+      "n_samples": 100,
+      "time_s": 8.69847583770752,
+      "faithfulness": 0.4907407407407408
+    },
+    {
+      "n_samples": 200,
+      "time_s": 17.2372829914093,
+      "faithfulness": 0.49470899470899476
+    }
+  ]
+}
